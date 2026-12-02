@@ -1,0 +1,18 @@
+# Only these player names can get the item and use the ability.
+owner-names:
+  - xnervuv
+
+cooldown-seconds: 10   # starts when you grab a target
+hold-time-seconds: 10  # after this long the target is launched automatically
+break-distance: 12.0   # if the target gets stuck further than this from you, it is released
+
+grab-range: 5.0        # max distance (blocks) to grab a target by hitting it
+hold-distance: 3.0     # how far in front of your eyes the target is held
+hold-y-offset: 1.2     # how far below eye level the target's feet are held
+
+launch-ticks: 12       # how many ticks the throw lasts
+launch-step: 1.5       # blocks moved per tick during the throw
+
+hit-blast-delay-ticks: 8   # minimum ticks between shrieks when you hit the held target (0 = no limit)
+blast-damage: 10.0     # 10 = 5 hearts, per shriek (sonic boom damage ignores armour)
+wither-seconds: 5      # Wither applied by each blast

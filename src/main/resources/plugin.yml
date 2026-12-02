@@ -1,0 +1,17 @@
+name: TelekinesisAmethyst
+version: '1.0.0'
+main: dev.telekinesis.TelekinesisPlugin
+api-version: '26.2'
+description: Grab, hold and launch mobs and players with a Telekinesis Amethyst.
+commands:
+  telekinesis:
+    description: Telekinesis Amethyst commands
+    usage: /telekinesis <give|reload>
+    permission: telekinesis.use
+permissions:
+  telekinesis.use:
+    description: Use the telekinesis command
+    default: op
+  telekinesis.admin:
+    description: Reload the config
+    default: op
